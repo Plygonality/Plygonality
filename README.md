@@ -1,6 +1,6 @@
 ### Plygon
 
-Technical artist. Procedural systems, environment art, and DCC tooling.
+Technical artist. Procedural systems, environment art, and DCC tooling. Amateur astronomer: flagship project [ASTRON](https://github.com/Plygonality/ASTRON_Observatory_tools).
 
 HOWEST DAE, Game Graphics Production. Working stack: Blender (`bpy`, Geometry Nodes, shader / compositor graphs), Houdini (SOP, VEX, HDAs), Python, Unreal PCG.
 
@@ -19,5 +19,20 @@ Local FastMCP bridges. Cursor speaks stdio; a DCC-side TCP listener runs command
 
 **[NodeBridge](https://github.com/Plygonality/NodeBridge)**  
 A work-in-progress tool for converting procedural node setups between Blender, Houdini, and Unreal Engine.
+
+### Astronomy
+
+Amateur astronomer. Open-source tooling for calibrated telescope data. Outputs are candidates for human review, not discoveries.
+
+**Flagship: [ASTRON_Observatory_tools](https://github.com/Plygonality/ASTRON_Observatory_tools)**  
+Multi-observatory framework. Reads Roman, JWST, Hubble, TESS, Euclid, Rubin, ESO and ALMA products into one provenance-tracked model. Detection, photometry, anomaly ranking, injection-recovery validation, catalogue cross-match, time-domain and spectroscopy, audited SQLite candidate catalogue. Alpha.
+
+| Tool | Scope |
+|---|---|
+| [NGRST-Discovery-Toolkit](https://github.com/Plygonality/NGRST-Discovery-Toolkit) | Roman ASDF ingest → detection → photometry → anomaly ranking |
+| [RomanRecover](https://github.com/Plygonality/RomanRecover) | Injection-and-recovery completeness benchmarks for Roman WFI catalogues |
+| [RomanArtifactLens](https://github.com/Plygonality/RomanArtifactLens) | Per-candidate DQ and background evidence packets for Roman WFI exposures |
+
+The three Roman tools are ported into ASTRON; the original repositories stay as-is.
 
 [ArtStation](https://www.artstation.com/emil_van_dam) · [LinkedIn](https://www.linkedin.com/in/emil-van-dam-220731198) · [YouTube](https://youtube.com/@emiiiill20)

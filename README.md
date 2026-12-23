@@ -1,11 +1,20 @@
-### Plygon
+### Emil van Dam (Plygon)
 
-Technical artist. Procedural systems, environment art, and DCC tooling. Amateur astronomer: flagship project [ASTRON](https://github.com/Plygonality/ASTRON_Observatory_tools).
+I make procedural space environments in Blender and write tools for 3D software. I also search public telescope data for eclipses and fading sources.
 
-HOWEST DAE, Game Graphics Production. Working stack: Blender (`bpy`, Geometry Nodes, shader / compositor graphs), Houdini (SOP, VEX, HDAs), Python, Unreal PCG.
+I study Game Graphics Production at Howest DAE in Kortrijk, Belgium, and I'm open to internships, junior roles and freelance work.
 
-**[Plygon-mcp](https://github.com/Plygonality/Plygon-mcp)**  
-Local FastMCP bridges. Cursor speaks stdio; a DCC-side TCP listener runs commands on the main thread. Scene inspect → mutate → viewport capture → export. MIT. Bind is localhost only. No telemetry.
+**[plygonality.github.io](https://plygonality.github.io)** has my renders and blog, and a demo of each tool below that runs in your browser.
+
+### 3D software
+
+| Tool | What it does | Status |
+|---|---|---|
+| [Plygon-mcp](https://github.com/Plygonality/Plygon-mcp) | Lets an AI agent read and edit the scene you have open in Blender, Houdini, SOLIDWORKS or Unreal Engine. ZBrush, Substance Painter and Substance Designer are experimental. | Released, 0.2.5 |
+| [NodeBridge](https://github.com/Plygonality/NodeBridge) | Rebuilds Blender node graphs in Houdini and Unreal Engine 5, using their own nodes. | 0.5.0, partly untested |
+| [WCSScene](https://github.com/Plygonality/WCSScene) | Puts telescope images and source catalogues into Blender at their real sky positions. | Usable, not tested on flight data |
+
+Plygon-mcp runs on your own computer, with a separate port for each program:
 
 | DCC | Bind | Process |
 |---|---|---|
@@ -17,22 +26,18 @@ Local FastMCP bridges. Cursor speaks stdio; a DCC-side TCP listener runs command
 | Substance 3D Painter 10.1+ | `127.0.0.1:9881` | plugin + `plygon-substance-painter-mcp` |
 | Substance 3D Designer 11.2.1+ | `127.0.0.1:9882` | plugin + `plygon-substance-designer-mcp` |
 
-**[NodeBridge](https://github.com/Plygonality/NodeBridge)**  
-A work-in-progress tool for converting procedural node setups between Blender, Houdini, and Unreal Engine.
+I work mostly with Geometry Nodes, and also in Houdini and Unreal Engine 5. The tools are written in Python.
 
 ### Astronomy
 
-Amateur astronomer. Open-source tooling for calibrated telescope data. Outputs are candidates for human review, not discoveries.
+I'm an amateur astronomer. None of my results is a confirmed discovery.
 
-**Flagship: [ASTRON_Observatory_tools](https://github.com/Plygonality/ASTRON_Observatory_tools)**  
-Multi-observatory framework. Reads Roman, JWST, Hubble, TESS, Euclid, Rubin, ESO and ALMA products into one provenance-tracked model. Detection, photometry, anomaly ranking, injection-recovery validation, catalogue cross-match, time-domain and spectroscopy, audited SQLite candidate catalogue. Alpha.
+- [TIC 259784884](https://plygonality.github.io/blog/tic-259784884.html): Gaia had already listed this star as a binary. In TESS data the two stars also eclipse each other, every 28.63 days.
+- [Brown dwarf candidates](https://plygonality.github.io/blog/gaia-tess-brown-dwarfs.html): stars with a Gaia DR4 orbit where TESS shows a dip in brightness at the predicted time.
+- [AT 2026anlz](https://plygonality.github.io/blog/at-2026anlz.html): a fading source in Roman's commissioning images. Quinten Tomaro reported it first, and I reported it independently on the same day.
 
-| Tool | Scope |
-|---|---|
-| [NGRST-Discovery-Toolkit](https://github.com/Plygonality/NGRST-Discovery-Toolkit) | Roman ASDF ingest → detection → photometry → anomaly ranking |
-| [RomanRecover](https://github.com/Plygonality/RomanRecover) | Injection-and-recovery completeness benchmarks for Roman WFI catalogues |
-| [RomanArtifactLens](https://github.com/Plygonality/RomanArtifactLens) | Per-candidate DQ and background evidence packets for Roman WFI exposures |
+**[ASTRON](https://github.com/Plygonality/ASTRON_Observatory_tools)** is my main astronomy tool. It searches data from Roman, JWST, Hubble, TESS and other observatories. An optional part, Transient Hunter, watches Roman's public catalogues for sources that change. It's an early version, tested on synthetic data.
 
-The three Roman tools are ported into ASTRON; the original repositories stay as-is.
+ASTRON includes two earlier tools: [RomanArtifactLens](https://github.com/Plygonality/RomanArtifactLens), which collects evidence about one position in a Roman image, and [RomanRecover](https://github.com/Plygonality/RomanRecover), which measures how many sources a search misses.
 
-[ArtStation](https://www.artstation.com/emil_van_dam) · [LinkedIn](https://www.linkedin.com/in/emil-van-dam-220731198) · [YouTube](https://youtube.com/@emiiiill20)
+[ArtStation](https://www.artstation.com/emil_van_dam) · [LinkedIn](https://www.linkedin.com/in/emil-van-dam-220731198) · [YouTube](https://youtube.com/@emiiiill20) · [Instagram](https://www.instagram.com/er_vandam)

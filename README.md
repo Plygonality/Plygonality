@@ -14,6 +14,18 @@ I study Game Graphics Production at Howest DAE in Kortrijk, Belgium, and I'm ope
 | [NodeBridge](https://github.com/Plygonality/NodeBridge) | Rebuilds Blender node graphs in Houdini and Unreal Engine 5, using their own nodes. | 0.5.0, partly untested |
 | [WCSScene](https://github.com/Plygonality/WCSScene) | Puts telescope images and source catalogues into Blender at their real sky positions. | Usable, not tested on flight data |
 
+Plygon-mcp runs on your own computer, with a separate port for each program:
+
+| DCC | Bind | Process |
+|---|---|---|
+| Blender 3.0+ | `127.0.0.1:9876` | add-on + `plygon-blender-mcp` |
+| Houdini 19.5+ | `127.0.0.1:9877` | package + `plygon-houdini-mcp` |
+| SolidWorks 2022+ | `127.0.0.1:9878` | listener + `plygon-solidworks-mcp` |
+| Unreal Engine 5.4+ | `127.0.0.1:9879` | plugin + `plygon-unreal-mcp` |
+| ZBrush 2026.0+ | `127.0.0.1:9880` | listener + `plygon-zbrush-mcp` |
+| Substance 3D Painter 10.1+ | `127.0.0.1:9881` | plugin + `plygon-substance-painter-mcp` |
+| Substance 3D Designer 11.2.1+ | `127.0.0.1:9882` | plugin + `plygon-substance-designer-mcp` |
+
 I work mostly with Geometry Nodes, and also in Houdini and Unreal Engine 5. The tools are written in Python.
 
 ### Astronomy

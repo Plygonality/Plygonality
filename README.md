@@ -18,8 +18,8 @@ Connects an AI agent to the 3D program you have open. The agent can read the sce
 **[NodeBridge](https://github.com/Plygonality/NodeBridge)**  
 Rebuilds Blender node graphs in Houdini and Unreal Engine 5. It reads the graph, works out what it does, and writes a script that recreates it with the other program's own nodes. Version 0.5.0, partly untested.
 
-**[ASTRON](https://github.com/Plygonality/ASTRON_Observatory_tools)**  
-Searches data from Roman, JWST, Hubble, TESS and other observatories. It converts the data to one format, so the same search works on all of them. An optional part, Transient Hunter, watches Roman's public catalogues for sources that change. Early version, tested on synthetic data.
+**[ACHIRD](https://github.com/Plygonality/ACHIRD_Skywatch)**  
+Searches public data from Roman, JWST, Hubble, TESS and other observatories for unusual sources, and keeps one list of candidates to check. It has two sub tools: Achird Radio, for radio telescopes such as LOFAR and ALMA, and Achird Transient Hunter, which watches Roman's public catalogues for sources that appear, vanish or change. Version 0.1.1, partly untested.
 
 ### Skills
 
